@@ -1,0 +1,177 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+
+/* This replaces tailwind.config.js in Tailwind v4 */
+@theme {
+  --font-inter: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-caveat: 'Caveat', cursive;
+
+  --color-base: var(--bg-base);
+  --color-surface: var(--bg-surface);
+  --color-overlay: var(--bg-overlay);
+  --color-textMain: var(--text);
+  --color-muted: var(--text-muted);
+  --color-subtle: var(--text-subtle);
+  --color-love: var(--love);
+  --color-gold: var(--gold);
+  --color-rose: var(--rose);
+  --color-foam: var(--foam);
+  --color-iris: var(--iris);
+  --color-hlLow: var(--highlight-low);
+  --color-hlMed: var(--highlight-med);
+  --color-hlHigh: var(--highlight-high);
+  --color-borderC: var(--border);
+  --color-accent: var(--accent);
+}
+
+/* Theme: Rosé Pine */
+:root, [data-theme="rose-pine"] {
+  --bg-base: #191724;
+  --bg-surface: #1f1d2e;
+  --bg-overlay: #26233a;
+  --text: #e0def4;
+  --text-muted: #6e6a86;
+  --text-subtle: #908caa;
+  --love: #eb6f92;
+  --gold: #f6c177;
+  --rose: #ebbcba;
+  --foam: #9ccfd8;
+  --iris: #c4a7e7;
+  --highlight-low: #21202e;
+  --highlight-med: #403d52;
+  --highlight-high: #524f67;
+  --border: #2a2739;
+  --accent: #eb6f92;
+}
+
+/* Theme: Dhiraj Dark */
+[data-theme="dhiraj-dark"] {
+  --bg-base: #0d0d0d;
+  --bg-surface: #161616;
+  --bg-overlay: #1e1e1e;
+  --text: #ffffff;
+  --text-muted: #666666;
+  --text-subtle: #999999;
+  --love: #ff6b9d;
+  --gold: #ffd93d;
+  --rose: #ff9ff3;
+  --foam: #54e1d3;
+  --iris: #a29bfe;
+  --highlight-low: #1a1a1a;
+  --highlight-med: #2d2d2d;
+  --highlight-high: #404040;
+  --border: #2a2a2a;
+  --accent: #ff6b9d;
+}
+
+/* Theme: Tokyo Night */
+[data-theme="tokyo-night"] {
+  --bg-base: #1a1b26;
+  --bg-surface: #16161e;
+  --bg-overlay: #1f2335;
+  --text: #c0caf5;
+  --text-muted: #565f89;
+  --text-subtle: #9aa5ce;
+  --love: #f7768e;
+  --gold: #e0af68;
+  --rose: #bb9af7;
+  --foam: #7dcfff;
+  --iris: #bb9af7;
+  --highlight-low: #1f2335;
+  --highlight-med: #292e42;
+  --highlight-high: #3b4261;
+  --border: #292e42;
+  --accent: #7aa2f7;
+}
+
+/* Theme: Catppuccin */
+[data-theme="catppuccin"] {
+  --bg-base: #1e1e2e;
+  --bg-surface: #181825;
+  --bg-overlay: #313244;
+  --text: #cdd6f4;
+  --text-muted: #6c7086;
+  --text-subtle: #a6adc8;
+  --love: #f38ba8;
+  --gold: #f9e2af;
+  --rose: #f5c2e7;
+  --foam: #94e2d5;
+  --iris: #cba6f7;
+  --highlight-low: #1e1e2e;
+  --highlight-med: #45475a;
+  --highlight-high: #585b70;
+  --border: #313244;
+  --accent: #f38ba8;
+}
+
+/* Theme: Nord */
+[data-theme="nord"] {
+  --bg-base: #2e3440;
+  --bg-surface: #3b4252;
+  --bg-overlay: #434c5e;
+  --text: #eceff4;
+  --text-muted: #4c566a;
+  --text-subtle: #d8dee9;
+  --love: #bf616a;
+  --gold: #ebcb8b;
+  --rose: #b48ead;
+  --foam: #8fbcbb;
+  --iris: #b48ead;
+  --highlight-low: #3b4252;
+  --highlight-med: #434c5e;
+  --highlight-high: #4c566a;
+  --border: #4c566a;
+  --accent: #88c0d0;
+}
+
+/* Theme: Gruvbox */
+[data-theme="gruvbox"] {
+  --bg-base: #282828;
+  --bg-surface: #1d2021;
+  --bg-overlay: #3c3836;
+  --text: #ebdbb2;
+  --text-muted: #665c54;
+  --text-subtle: #a89984;
+  --love: #fb4934;
+  --gold: #fabd2f;
+  --rose: #d3869b;
+  --foam: #8ec07c;
+  --iris: #d3869b;
+  --highlight-low: #3c3836;
+  --highlight-med: #504945;
+  --highlight-high: #665c54;
+  --border: #504945;
+  --accent: #fe8019;
+}
+
+body {
+  background-color: #0e0e0e;
+  margin: 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--highlight-med);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--highlight-high);
+}
+
+/* Blinking Cursor Animation */
+@keyframes blink {
+  50% { opacity: 0; }
+}
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
